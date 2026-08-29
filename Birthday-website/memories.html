@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Memories 📸</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <nav class="navbar">
+
+        <div class="logo">✨ Wishes For You</div>
+
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="friendship.html">Friendship</a>
+            <a href="wishes.html">Wishes</a>
+            <a class="active" href="memories.html">Memories</a>
+            <a href="surprise.html">Surprise</a>
+        </div>
+
+    </nav>
+
+
+    <header class="page-header">
+
+        <span class="section-label">Our little memory box 📸</span>
+
+        <h1>Moments we never want to forget.</h1>
+
+        <p>
+            Replace these pictures with your own memories.
+        </p>
+
+    </header>
+
+
+    <section class="gallery">
+
+
+        <div class="memory-card large">
+
+            <img src="images/memory1.jpg" alt="Friendship memory" onclick="openLightbox(this.src)">
+
+            <div class="memory-info">
+                <span>Memory 01</span>
+                <h3>The Beginning</h3>
+                <p>Add your memory caption here.</p>
+            </div>
+
+        </div>
+
+
+        <div class="memory-card">
+
+            <img src="images/memory2.jpg" alt="Friendship memory" onclick="openLightbox(this.src)">
+
+            <div class="memory-info">
+                <span>Memory 02</span>
+                <h3>Good Times</h3>
+                <p>Add your caption.</p>
+            </div>
+
+        </div>
+
+
+        <div class="memory-card">
+
+            <img src="images/memory3.jpg" alt="Friendship memory" onclick="openLightbox(this.src)">
+
+            <div class="memory-info">
+                <span>Memory 03</span>
+                <h3>Crazy Moments</h3>
+                <p>Add your caption.</p>
+            </div>
+
+        </div>
+
+
+        <div class="memory-card">
+
+            <img src="images/memory4.jpg" alt="Friendship memory" onclick="openLightbox(this.src)">
+
+            <div class="memory-info">
+                <span>Memory 04</span>
+                <h3>Unforgettable</h3>
+                <p>Add your caption.</p>
+            </div>
+
+        </div>
+
+
+        <div class="memory-card">
+
+            <img src="images/memory5.jpg" alt="Friendship memory" onclick="openLightbox(this.src)">
+
+            <div class="memory-info">
+                <span>Memory 05</span>
+                <h3>One More Memory</h3>
+                <p>Add your caption.</p>
+            </div>
+
+        </div>
+
+
+    </section>
+
+
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+
+        <button class="close-lightbox">×</button>
+
+        <img id="lightbox-img" src="" alt="Enlarged memory">
+
+    </div>
+
+
+    <section class="cta-section">
+
+        <h2>But wait... 🎁</h2>
+
+        <p>
+            The memories aren't the end.
+            There's one final surprise waiting.
+        </p>
+
+        <a href="surprise.html" class="btn primary">
+            Open The Final Surprise →
+        </a>
+
+    </section>
+
+
+    <footer>
+        Made with ❤️ by Loki • Navya • Sunny • Loki
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
